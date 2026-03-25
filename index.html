@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Parv Bhalani | Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/styles.css?v=4" />
+  </head>
+  <body>
+    <!-- Background Animation Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">Parv<span class="dot">.</span>cv</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact" id="contactNavLink">Contact</a>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section">
+      <div class="container hero-grid">
+        <div class="intro fade-in-up">
+          <div class="badge">Available for work</div>
+          <h1 id="name">Your Name</h1>
+          <h2 class="gradient-text" id="title">Full Stack Developer</h2>
+          <p id="about-hero">Building digital experiences with code and creativity.</p>
+          
+
+          <div class="actions">
+            <div class="socials" aria-label="social links">
+              <a id="githubLink" href="#" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+              <a id="linkedinLink" href="#" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+              <a id="emailBtn" href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-container fade-in-up delay-200">
+          <div class="profile-glow"></div>
+        <img src="assets/profile.jpg" alt="Parv Bhalani" class="avatar" id="avatar" />
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="about" class="section fade-in">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <div class="line"></div>
+        </div>
+        <div class="about-content glass-card">
+          <p id="aboutText">Loading...</p>
+          <div class="info-grid">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span id="location">Location</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <span id="email">Email</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-university"></i>
+              <span id="meta">Parul University</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-birthday-cake"></i>
+              <span id="dob">7/12/2004</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="skills" class="section fade-in">
+        <div class="section-header">
+          <h2 class="section-title">Tech Stack</h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category glass-card">
+            <div class="cat-header">
+              <i class="fas fa-code"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="chips" id="skillsFrontend"></div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <div class="cat-header">
+              <i class="fas fa-server"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="chips" id="skillsBackend"></div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <div class="cat-header">
+              <i class="fas fa-terminal"></i>
+              <h3>Languages & DSA</h3>
+            </div>
+            <div class="chips" id="skillsLang"></div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <div class="cat-header">
+              <i class="fas fa-cloud"></i>
+              <h3>Infra & Tools</h3>
+            </div>
+            <div class="chips" id="skillsInfra"></div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <div class="cat-header">
+              <i class="fas fa-brain"></i>
+              <h3>AI Integrated Programming Skills</h3>
+            </div>
+            <div class="chips" id="skillsAI"></div>
+          </div>
+        </div>
+      </section>
+
+      
+
+      <section id="contact" class="section fade-in">
+        <div class="cta-card">
+            <h2>Let's Work Together</h2>
+            <p>Interested in collaborating or have a question? Feel free to reach out.</p>
+            <button id="contactBtn" class="btn primary-btn">Say Hello <i class="fas fa-paper-plane"></i></button>
+            <form id="helloForm" class="hello-form" style="display:none;">
+              <input type="text" id="helloName" placeholder="Your name" required />
+              <textarea id="helloMessage" placeholder="Say hello or leave a message..." rows="3"></textarea>
+              <button type="submit" class="btn primary-btn">Send <i class="fas fa-paper-plane"></i></button>
+            </form>
+            <p id="helloFeedback" class="hello-feedback" style="display:none;"></p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-logo">Parv<span class="dot">.</span>cv</div>
+        <p>© 2025 Parv Bhalani. All rights reserved.</p>
+        <div class="footer-socials">
+             <!-- Cloned via JS or static -->
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js?v=4"></script>
+  </body>
+</html>
